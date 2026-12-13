@@ -750,6 +750,11 @@ export default function MontaureoPlatform() {
         </div>
         <DocumentsMention />
         <PressMention />
+        <footer style={{ textAlign: "center", padding: "20px 16px 32px" }}>
+          <a className="link" href="https://x.com/Montaureo" target="_blank" rel="noopener noreferrer" style={{ color: C.mist, fontSize: 13, textUnderlineOffset: 4 }}>
+            Montaureo on X
+          </a>
+        </footer>
       </div>
     );
   }
