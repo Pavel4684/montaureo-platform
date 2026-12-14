@@ -751,6 +751,7 @@ export default function MontaureoPlatform() {
         <DocumentsMention />
         <PressMention />
         <footer style={{ textAlign: "center", padding: "20px 16px 32px" }}>
+          <a href="/media.html" style={{ color: C.goldHi, display: "inline-block", marginRight: 18, fontSize: 13 }}>Media &amp; Social Links</a>
           <a className="link" href="https://x.com/Montaureo" target="_blank" rel="noopener noreferrer" style={{ color: C.mist, fontSize: 13, textUnderlineOffset: 4 }}>
             Montaureo on X
           </a>
