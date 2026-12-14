@@ -31,6 +31,22 @@
     a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:.2em}
     @media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:530px){.grid{grid-template-columns:1fr}main{padding-block:2.35rem}}
+
+    /* Media platform cards */
+    .grid{grid-template-columns:1fr;gap:1.75rem}
+    section{padding:0;background:transparent;border:0;border-radius:0}
+    h2{margin-bottom:.85rem;padding-bottom:.65rem;border-bottom:1px solid var(--edge)}
+    section ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}
+    li+li{border-top:0}
+    section li a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.7rem;align-items:center;min-height:4rem;padding:.65rem .75rem;border-radius:.75rem;border:1px solid rgba(198,163,90,.22);background:linear-gradient(140deg,#17171c,var(--panel));transition:border-color .15s,background .15s}
+    section li a:hover,section li a:focus-visible{border-color:var(--gold);background:#201c18;text-decoration:none}
+    .badge{display:grid;place-items:center;inline-size:2.45rem;block-size:2.45rem;border-radius:.65rem;color:var(--brand);background:#24232a;background:color-mix(in srgb,var(--brand) 13%,#1b191e);font-size:.8rem;font-weight:750;line-height:1}
+    .badge svg{inline-size:1.4rem;block-size:1.4rem}
+    .name{color:#f5f1e8;font-size:.91rem;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+    .arrow{color:var(--gold);opacity:.82;font-size:.9rem}
+    @media(max-width:850px){section ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:540px){section ul{grid-template-columns:1fr}.grid{gap:1.4rem}}
+    @media(prefers-reduced-motion:reduce){section li a{transition:none}}
   </style>
 </head>
 <body>
@@ -43,59 +59,59 @@
       <section>
         <h2>Website &amp; documents</h2>
         <ul>
-          <li><a href="https://www.montaureo.com/">Montaureo <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://docs.montaureo.com/">Montaureo Docs <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.montaureo.com/"><span class="badge" aria-hidden="true" style="--brand:#f4d894">M</span><span class="name">Montaureo</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://docs.montaureo.com/"><span class="badge" aria-hidden="true" style="--brand:#f4d894">MD</span><span class="name">Montaureo Docs</span><span class="arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </section>
       <section>
         <h2>Video</h2>
         <ul>
-          <li><a href="https://www.youtube.com/@Citadel11">YouTube <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://vimeo.com/montaureo">Vimeo <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.dailymotion.com/user/pavel-fph716">Dailymotion <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://peertube.wtf/c/montaureo_music/videos">PeerTube <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.bitchute.com/channel/fPIHebFvOWgX">BitChute <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.tiktok.com/@montaureo">TikTok <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.nicovideo.jp/user/146035893">niconico <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.youtube.com/@Citadel11"><span class="badge" aria-hidden="true" style="--brand:#ff727c"><svg viewBox="0 0 24 24" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="m10 8.6 6 3.4-6 3.4z" fill="#241316"/></svg></span><span class="name">YouTube</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://vimeo.com/montaureo"><span class="badge" aria-hidden="true" style="--brand:#76c8f1">V</span><span class="name">Vimeo</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.dailymotion.com/user/pavel-fph716"><span class="badge" aria-hidden="true" style="--brand:#86b6fb">D</span><span class="name">Dailymotion</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://peertube.wtf/c/montaureo_music/videos"><span class="badge" aria-hidden="true" style="--brand:#f7aa6e">PT</span><span class="name">PeerTube</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.bitchute.com/channel/fPIHebFvOWgX"><span class="badge" aria-hidden="true" style="--brand:#f5aa65">BC</span><span class="name">BitChute</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.tiktok.com/@montaureo"><span class="badge" aria-hidden="true" style="--brand:#75e6de">♪</span><span class="name">TikTok</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.nicovideo.jp/user/146035893"><span class="badge" aria-hidden="true" style="--brand:#e7e6ea">N</span><span class="name">niconico</span><span class="arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </section>
       <section>
         <h2>Montaureo Talks</h2>
         <ul>
-          <li><a href="https://open.spotify.com/show/2TWt3CLunYf68RhJ5YHPC3">Spotify <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://music.amazon.com/podcasts/0cc2b7cf-c66b-417b-bc1f-f7850111c534/montaureo-talks">Amazon Music <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.deezer.com/show/1003840742">Deezer <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://pocketcasts.com/podcast/montaureo-talks/4402b510-d342-013f-5fec-0effd344c7f3">Pocket Casts <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://podcastaddict.com/podcast/montaureo-talks/7423965">Podcast Addict <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://tunein.com/podcasts/Business--Economics-Podcasts/Montaureo-Talks-p4878701/">TuneIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://castbox.fm/channel/Montaureo-Talks-id7520796">Castbox <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://hearthis.at/montaureo/">hearthis.at <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://archive.org/details/montaureo-talks">Internet Archive (podcast) <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://anchor.fm/s/11b0fcec4/podcast/rss">Podcast RSS feed <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://open.spotify.com/show/2TWt3CLunYf68RhJ5YHPC3"><span class="badge" aria-hidden="true" style="--brand:#60e693"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9.5" fill="currentColor"/><path d="M6.5 9.5c4.2-1.1 8-.5 11 1.4m-10 1.6c3.4-.8 6.4-.3 9 1.2m-8 1.7c2.4-.5 4.8-.2 6.8.9" fill="none" stroke="#102519" stroke-width="1.35" stroke-linecap="round"/></svg></span><span class="name">Spotify</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://music.amazon.com/podcasts/0cc2b7cf-c66b-417b-bc1f-f7850111c534/montaureo-talks"><span class="badge" aria-hidden="true" style="--brand:#80d3ef">AM</span><span class="name">Amazon Music</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.deezer.com/show/1003840742"><span class="badge" aria-hidden="true" style="--brand:#c9a1f9">♥</span><span class="name">Deezer</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://pocketcasts.com/podcast/montaureo-talks/4402b510-d342-013f-5fec-0effd344c7f3"><span class="badge" aria-hidden="true" style="--brand:#ff8c90">PC</span><span class="name">Pocket Casts</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://podcastaddict.com/podcast/montaureo-talks/7423965"><span class="badge" aria-hidden="true" style="--brand:#f4a16e">PA</span><span class="name">Podcast Addict</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://tunein.com/podcasts/Business--Economics-Podcasts/Montaureo-Talks-p4878701/"><span class="badge" aria-hidden="true" style="--brand:#7ce2d2">Ti</span><span class="name">TuneIn</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://castbox.fm/channel/Montaureo-Talks-id7520796"><span class="badge" aria-hidden="true" style="--brand:#ffaa74">CB</span><span class="name">Castbox</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://hearthis.at/montaureo/"><span class="badge" aria-hidden="true" style="--brand:#6ddd98">H</span><span class="name">hearthis.at</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://archive.org/details/montaureo-talks"><span class="badge" aria-hidden="true" style="--brand:#dadcf3">IA</span><span class="name">Internet Archive (podcast)</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://anchor.fm/s/11b0fcec4/podcast/rss"><span class="badge" aria-hidden="true" style="--brand:#ffb878"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><circle cx="6" cy="18" r="1.5" fill="currentColor"/></svg></span><span class="name">Podcast RSS feed</span><span class="arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </section>
       <section>
         <h2>Music</h2>
         <ul>
-          <li><a href="https://soundcloud.com/montaureo">SoundCloud <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://audiomack.com/montaureo">Audiomack <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://audius.co/montaureo">Audius <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.mixcloud.com/montaureo/">Mixcloud <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.reverbnation.com/montaureo">ReverbNation <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://eggs.mu/artist/montaureo">Eggs <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://archive.org/details/montaureo-songs">Internet Archive (songs) <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://soundcloud.com/montaureo"><span class="badge" aria-hidden="true" style="--brand:#ffab70"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 16h10a3 3 0 1 0-.7-5.9A4.9 4.9 0 0 0 8 11z" fill="currentColor"/><path d="M3 13v2m2-4v5m2-6v6" stroke="currentColor" stroke-linecap="round"/></svg></span><span class="name">SoundCloud</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://audiomack.com/montaureo"><span class="badge" aria-hidden="true" style="--brand:#ffd477">AM</span><span class="name">Audiomack</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://audius.co/montaureo"><span class="badge" aria-hidden="true" style="--brand:#bb9af8">A</span><span class="name">Audius</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.mixcloud.com/montaureo/"><span class="badge" aria-hidden="true" style="--brand:#c3a9ff">MC</span><span class="name">Mixcloud</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.reverbnation.com/montaureo"><span class="badge" aria-hidden="true" style="--brand:#ff8386">★</span><span class="name">ReverbNation</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://eggs.mu/artist/montaureo"><span class="badge" aria-hidden="true" style="--brand:#e7dd85">E</span><span class="name">Eggs</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://archive.org/details/montaureo-songs"><span class="badge" aria-hidden="true" style="--brand:#dadcf3">IA</span><span class="name">Internet Archive (songs)</span><span class="arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </section>
       <section>
         <h2>Social</h2>
         <ul>
-          <li><a href="https://x.com/Montaureo">X <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.reddit.com/user/Montaureo/">Reddit <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://bsky.app/profile/montaureo.bsky.social">Bluesky <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://mastodon.social/@montaureo">Mastodon <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.tumblr.com/montaureo">Tumblr <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.minds.com/montaureo">Minds <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.pinterest.com/pavel5580/">Pinterest <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://x.com/Montaureo"><span class="badge" aria-hidden="true" style="--brand:#f1eff5">𝕏</span><span class="name">X</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.reddit.com/user/Montaureo/"><span class="badge" aria-hidden="true" style="--brand:#ff977a">R</span><span class="name">Reddit</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://bsky.app/profile/montaureo.bsky.social"><span class="badge" aria-hidden="true" style="--brand:#83bdfc">BS</span><span class="name">Bluesky</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://mastodon.social/@montaureo"><span class="badge" aria-hidden="true" style="--brand:#b7abfb">M</span><span class="name">Mastodon</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.tumblr.com/montaureo"><span class="badge" aria-hidden="true" style="--brand:#bccdea">t</span><span class="name">Tumblr</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.minds.com/montaureo"><span class="badge" aria-hidden="true" style="--brand:#f1da89">M</span><span class="name">Minds</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.pinterest.com/pavel5580/"><span class="badge" aria-hidden="true" style="--brand:#fa838b">P</span><span class="name">Pinterest</span><span class="arrow" aria-hidden="true">↗</span></a></li>
         </ul>
       </section>
     </div>
